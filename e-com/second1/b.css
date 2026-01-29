@@ -1,0 +1,89 @@
+.hero_boutique{
+    background-image: url(../8cb7d960-9f86-4e54-b294-faf3308cc322.png);
+    height:500px;
+    background-size: auto;
+    
+    
+}
+.hot{
+    text-align: center;
+}
+.grid_wrapper{
+    display: flex;
+    justify-content: center;
+}
+article .hot .h_grid{
+    display: grid;
+    margin: 23px 15px;
+    grid-template-columns: repeat(3,250px);
+    grid-template-rows: repeat(2,300px);
+    gap: 2em;
+}
+.hot h1{
+    font-size: 25px;
+    margin: 10px;
+    color: rgb(165, 42, 42);
+    font-family: 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.h_grid img{
+    width: 100%;
+    height: 80%;
+    border-radius: 10px;
+    object-fit: cover;
+    transition: all 1s;
+}
+.h_grid img:hover{
+    transform: scale(1.09);
+    margin-bottom: 15px;
+}
+.h_grid h3{
+    color: rgb(244, 2, 2);
+}
+
+
+.offre{
+    display: flex;
+    width: 100%;
+    height: 500px;
+}
+.offre .red,.bleu{
+    width: 50%;
+}
+.red{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    background-color: brown;
+    transition: all 1s;
+}
+.red:hover .one{
+    display: none;
+}
+.red span{
+    display: none;
+    transition: all 1s;
+}
+
+.red:hover{
+    background-color: rgb(14, 187, 187);
+}
+
+.red:hover span{
+    display: block;
+    color: white;
+}
+span h2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bleu{
+    background-image: url(../street.jpg);
+    background-size: cover ;
+    box-sizing: border-box;
+    transition: all 1s;
+}
+.bleu:hover{
+    background-image: url(../pink.jpg);
+}
